@@ -38,7 +38,8 @@ def load_photo(path):
     return cv2.imread(path)
 
 
-def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=False):
+def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=False,
+                    save_united_facades=False, save_united_roofs=False):
     facades = find_relevant_facades(street_name, model_file, target_id)
     if not facades:
         return None, None
@@ -53,6 +54,11 @@ def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=Fa
         details_facade_name = DEBUG_IMGS_FOLDER_NAME + DETAILS_FACADE_IMG_NAME+".jpg"
         united_roof_name = DEBUG_IMGS_FOLDER_NAME + UNITED_ROOF_IMG_NAME+".jpg"
         details_roof_name = DEBUG_IMGS_FOLDER_NAME + DETAILS_ROOF_IMG_NAME+".jpg"
+
+    if save_united_facades:
+        united_facade_name = DEBUG_IMGS_FOLDER_NAME + UNITED_FACADE_IMG_NAME + target_id + ".jpg"
+    if save_united_roofs:
+        united_roof_name = DEBUG_IMGS_FOLDER_NAME + UNITED_ROOF_IMG_NAME + target_id + ".jpg"
 
     idx = 0
     skewed_facade_imgs = []

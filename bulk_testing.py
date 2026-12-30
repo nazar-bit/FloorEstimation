@@ -7,7 +7,7 @@ logger = logging.getLogger(__name__)
 
 
 # Runs the estimation for every building in the table and fills in est_normal and est_roof
-def estimate_all(df):
+def estimate_all(df, save_united_facades=False, save_united_roofs=False):
     # sorted for optimization,
     # so that buildings with the same photos come one after another
     ordered = df.sort_values(["territory", "group"])
@@ -16,7 +16,10 @@ def estimate_all(df):
         model_file = CITY_GML_FOLDER + row["gml_file"]
         group_dir = OBLIQUE_IMGS_FOLDER + row["territory"] + "/" + row["group"]
         try:
-            floors, roof_floors = estimate_floors(row["street_name"].strip(), model_file, row["building_id"], group_dir)
+            floors, roof_floors = estimate_floors(row["street_name"].strip(), model_file,
+                                                  row["building_id"], group_dir,
+                                                  save_united_facades=save_united_facades,
+                                                  save_united_roofs=save_united_roofs)
         except Exception:
             logger.exception("%s: crashed", row["building_id"])
             floors, roof_floors = None, None
@@ -64,7 +67,8 @@ def make_stats(df):
 
 
 
-def run_bulk_test(csv_path, territory=None, group=None, first_n=None):
+def run_bulk_test(csv_path, territory=None, group=None, first_n=None,
+                  save_united_facades=False, save_united_roofs=False):
     df = pd.read_csv(csv_path)
     if territory is not None:
         df = df[df["territory"] == territory]
@@ -76,7 +80,7 @@ def run_bulk_test(csv_path, territory=None, group=None, first_n=None):
         print("No buildings match")
         return
 
-    estimate_all(df)
+    estimate_all(df, save_united_facades, save_united_roofs)
     stats = make_stats(df)
 
     whole_numbers = ["n_roof", "n_normal", "n_underground", "est_roof", "est_normal", "est_underground"]
@@ -94,4 +98,4 @@ def run_bulk_test(csv_path, territory=None, group=None, first_n=None):
 if __name__ == "__main__":
     logging.basicConfig(filename="bulk_testing.log", filemode="w", encoding="utf-8", level=logging.INFO,
                         format="%(levelname)s %(name)s: %(message)s")
-    run_bulk_test("buildings.csv")
+    run_bulk_test("buildings.csv", save_united_facades=True, first_n=20, territory="uzemi02")
