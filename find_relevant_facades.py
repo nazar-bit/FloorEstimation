@@ -4,6 +4,7 @@ import numpy as np
 import geopandas as gpd
 import pandas as pd
 from shapely.geometry import LineString, Point
+from functools import lru_cache  
 
 
 logger = logging.getLogger(__name__)
@@ -29,6 +30,9 @@ MIN_FACADE_AREA = 60          # m2, smaller facades are discarded
 
 
 
+@lru_cache(maxsize=1)
+def load_gml(model_file):
+    return etree.parse(model_file)
 
 # Get geometry of one building according to kind (Walls/Roofs)
 def surfaces(building, kind):
@@ -68,6 +72,7 @@ def surfaces(building, kind):
 #         del pts[int(np.argmin(importance))]
 
 #     return np.array(pts)
+
 
 
 def wall_rectangle(points):
@@ -128,7 +133,7 @@ def distance_to_street(wall, normal, street, max_dist=MAX_DISTANCE_TO_STREET):
 
 # Sloped roofs of the building that face the same way as its street facades.
 def find_relevant_roofs(model_file, target_id, normal_facade):
-    tree = etree.parse(model_file)
+    tree = load_gml(model_file)
     building = tree.xpath("//bldg:Building[@gml:id=$id]", namespaces=NS, id=target_id)[0]
 
     min_cos = np.cos(np.radians(MAX_ANGLE))
@@ -163,14 +168,14 @@ def find_relevant_facades(street_name, model_file, target_id):
         return None
     street = found.geometry.union_all()
 
-    tree = etree.parse(model_file)
+    tree = load_gml(model_file)
 
     found_buildings = tree.xpath("//bldg:Building[@gml:id=$id]", namespaces=NS, id=target_id)
     if not found_buildings:
         logger.error("Building %s not found in %s", target_id, model_file)
         return None
     building = found_buildings[0]
-    walls = surfaces(building, "WallSurface")   #type: [np.array( () )]
+    walls = surfaces(building, "WallSurface")   #type  [np.array( () )]
     #roofs = surfaces(building, "RoofSurface")
 
     normals = []
@@ -222,7 +227,7 @@ if __name__ == "__main__":
     model_file = r"D:\FloorEstimation\Budovy_3D\Prah_7-4.gml"
     target_id = "_165873"
 
-    tree = etree.parse(model_file)
+    tree = load_gml(model_file)
 
     building = tree.xpath("//bldg:Building[@gml:id=$id]", namespaces=NS, id=target_id)[0]
     walls = surfaces(building, "WallSurface")

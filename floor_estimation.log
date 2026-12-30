@@ -1,300 +1,300 @@
-2026-12-29 18:02:08,425 DEBUG find_relevant_facades: Wall [[-7.42310540e+05 -1.04299915e+06  2.18283000e+02]
+2026-12-30 17:15:16,419 DEBUG find_relevant_facades: Wall [[-7.42310540e+05 -1.04299915e+06  2.18283000e+02]
  [-7.42306583e+05 -1.04299887e+06  2.18283000e+02]
  [-7.42306583e+05 -1.04299887e+06  2.22819000e+02]
  [-7.42310540e+05 -1.04299915e+06  2.22819000e+02]], distance to street 95.4 m
-2026-12-29 18:02:08,425 DEBUG find_relevant_facades: Wall [[-7.42306583e+05 -1.04299887e+06  2.18283000e+02]
+2026-12-30 17:15:16,419 DEBUG find_relevant_facades: Wall [[-7.42306583e+05 -1.04299887e+06  2.18283000e+02]
  [-7.42306850e+05 -1.04299611e+06  2.18283000e+02]
  [-7.42306850e+05 -1.04299611e+06  2.19388000e+02]
  [-7.42306583e+05 -1.04299887e+06  2.19388000e+02]], distance to street 27.0 m
-2026-12-29 18:02:08,426 DEBUG find_relevant_facades: Wall [[-7.42306850e+05 -1.04299611e+06  2.19346000e+02]
+2026-12-30 17:15:16,420 DEBUG find_relevant_facades: Wall [[-7.42306850e+05 -1.04299611e+06  2.19346000e+02]
  [-7.42309006e+05 -1.04299319e+06  2.19346000e+02]
  [-7.42309006e+05 -1.04299319e+06  2.22636000e+02]
  [-7.42306850e+05 -1.04299611e+06  2.22636000e+02]], distance to street 35.0 m
-2026-12-29 18:02:08,427 DEBUG find_relevant_facades: Wall [[-7.42315553e+05 -1.04299950e+06  2.18560000e+02]
+2026-12-30 17:15:16,421 DEBUG find_relevant_facades: Wall [[-7.42315553e+05 -1.04299950e+06  2.18560000e+02]
  [-7.42315741e+05 -1.04299707e+06  2.18560000e+02]
  [-7.42315741e+05 -1.04299707e+06  2.19612000e+02]
  [-7.42315553e+05 -1.04299950e+06  2.19612000e+02]], distance to street 35.9 m
-2026-12-29 18:02:08,427 DEBUG find_relevant_facades: Wall [[-7.42315741e+05 -1.04299707e+06  2.19586000e+02]
+2026-12-30 17:15:16,421 DEBUG find_relevant_facades: Wall [[-7.42315741e+05 -1.04299707e+06  2.19586000e+02]
  [-7.42318356e+05 -1.04299381e+06  2.19586000e+02]
  [-7.42318356e+05 -1.04299381e+06  2.22852000e+02]
  [-7.42315741e+05 -1.04299707e+06  2.22852000e+02]], distance to street 44.8 m
-2026-12-29 18:02:08,427 DEBUG find_relevant_facades: Wall [[-7.42298912e+05 -1.04296575e+06  2.18080000e+02]
+2026-12-30 17:15:16,421 DEBUG find_relevant_facades: Wall [[-7.42298912e+05 -1.04296575e+06  2.18080000e+02]
  [-7.42298784e+05 -1.04296197e+06  2.18080000e+02]
  [-7.42298784e+05 -1.04296197e+06  2.22770000e+02]
  [-7.42298912e+05 -1.04296575e+06  2.22770000e+02]], distance to street 16.4 m
-2026-12-29 18:02:08,428 DEBUG find_relevant_facades: Wall [[-7.42300517e+05 -1.04296571e+06  2.18080000e+02]
+2026-12-30 17:15:16,422 DEBUG find_relevant_facades: Wall [[-7.42300517e+05 -1.04296571e+06  2.18080000e+02]
  [-7.42298912e+05 -1.04296575e+06  2.18080000e+02]
  [-7.42298912e+05 -1.04296575e+06  2.19830000e+02]
  [-7.42300517e+05 -1.04296571e+06  2.19830000e+02]], distance to street 132.5 m
-2026-12-29 18:02:08,428 DEBUG find_relevant_facades: Wall [[-7.42299636e+05 -1.04298709e+06  2.17771000e+02]
+2026-12-30 17:15:16,423 DEBUG find_relevant_facades: Wall [[-7.42299636e+05 -1.04298709e+06  2.17771000e+02]
  [-7.42299514e+05 -1.04298349e+06  2.17771000e+02]
  [-7.42299514e+05 -1.04298349e+06  2.22770000e+02]
  [-7.42299636e+05 -1.04298709e+06  2.22770000e+02]], distance to street 20.0 m
-2026-12-29 18:02:08,429 DEBUG find_relevant_facades: Wall [[-7.42301564e+05 -1.04298701e+06  2.17771000e+02]
+2026-12-30 17:15:16,423 DEBUG find_relevant_facades: Wall [[-7.42301564e+05 -1.04298701e+06  2.17771000e+02]
  [-7.42299636e+05 -1.04298709e+06  2.17771000e+02]
  [-7.42299636e+05 -1.04298709e+06  2.19830000e+02]
  [-7.42301564e+05 -1.04298701e+06  2.19830000e+02]], distance to street 115.1 m
-2026-12-29 18:02:08,429 DEBUG find_relevant_facades: Wall [[-7.42300092e+05 -1.04297244e+06  2.22523000e+02]
+2026-12-30 17:15:16,423 DEBUG find_relevant_facades: Wall [[-7.42300092e+05 -1.04297244e+06  2.22523000e+02]
  [-7.42300891e+05 -1.04297158e+06  2.22523000e+02]
  [-7.42300891e+05 -1.04297158e+06  2.22860000e+02]
  [-7.42300092e+05 -1.04297244e+06  2.22860000e+02]], distance to street 24.2 m
-2026-12-29 18:02:08,430 DEBUG find_relevant_facades: Wall [[-7.42301099e+05 -1.04297753e+06  2.22519000e+02]
+2026-12-30 17:15:16,424 DEBUG find_relevant_facades: Wall [[-7.42301099e+05 -1.04297753e+06  2.22519000e+02]
  [-7.42300224e+05 -1.04297663e+06  2.22519000e+02]
  [-7.42300224e+05 -1.04297663e+06  2.22860000e+02]
  [-7.42301099e+05 -1.04297753e+06  2.22860000e+02]], distance to street 29.1 m
-2026-12-29 18:02:08,430 DEBUG find_relevant_facades: Wall [[-7.42300224e+05 -1.04297663e+06  2.22321000e+02]
+2026-12-30 17:15:16,424 DEBUG find_relevant_facades: Wall [[-7.42300224e+05 -1.04297663e+06  2.22321000e+02]
  [-7.42299688e+05 -1.04297528e+06  2.22321000e+02]
  [-7.42299688e+05 -1.04297528e+06  2.22860000e+02]
  [-7.42300224e+05 -1.04297663e+06  2.22860000e+02]], distance to street 21.9 m
-2026-12-29 18:02:08,431 DEBUG find_relevant_facades: Wall [[-7.42299688e+05 -1.04297528e+06  2.22321000e+02]
+2026-12-30 17:15:16,425 DEBUG find_relevant_facades: Wall [[-7.42299688e+05 -1.04297528e+06  2.22321000e+02]
  [-7.42299705e+05 -1.04297378e+06  2.22321000e+02]
  [-7.42299705e+05 -1.04297378e+06  2.22860000e+02]
  [-7.42299688e+05 -1.04297528e+06  2.22860000e+02]], distance to street 20.0 m
-2026-12-29 18:02:08,431 DEBUG find_relevant_facades: Wall [[-7.42299705e+05 -1.04297378e+06  2.22348000e+02]
+2026-12-30 17:15:16,425 DEBUG find_relevant_facades: Wall [[-7.42299705e+05 -1.04297378e+06  2.22348000e+02]
  [-7.42300092e+05 -1.04297244e+06  2.22348000e+02]
  [-7.42300092e+05 -1.04297244e+06  2.22860000e+02]
  [-7.42299705e+05 -1.04297378e+06  2.22860000e+02]], distance to street 18.6 m
-2026-12-29 18:02:08,431 DEBUG find_relevant_facades: Wall [[-7.42300456e+05 -1.04296195e+06  1.93485000e+02]
+2026-12-30 17:15:16,425 DEBUG find_relevant_facades: Wall [[-7.42300456e+05 -1.04296195e+06  1.93485000e+02]
  [-7.42300077e+05 -1.04295524e+06  1.93485000e+02]
  [-7.42300077e+05 -1.04295524e+06  1.93973000e+02]
  [-7.42300456e+05 -1.04296195e+06  1.93973000e+02]], distance to street 17.4 m
-2026-12-29 18:02:08,432 DEBUG find_relevant_facades: Wall [[-7.42300456e+05 -1.04296195e+06  2.19836000e+02]
+2026-12-30 17:15:16,426 DEBUG find_relevant_facades: Wall [[-7.42300456e+05 -1.04296195e+06  2.19836000e+02]
  [-7.42300435e+05 -1.04296157e+06  2.19836000e+02]
  [-7.42300435e+05 -1.04296157e+06  2.19842000e+02]
  [-7.42300456e+05 -1.04296195e+06  2.19842000e+02]], distance to street 17.8 m
-2026-12-29 18:02:08,432 DEBUG find_relevant_facades: Wall [[-7.42300077e+05 -1.04295524e+06  1.93485000e+02]
+2026-12-30 17:15:16,426 DEBUG find_relevant_facades: Wall [[-7.42300077e+05 -1.04295524e+06  1.93485000e+02]
  [-7.42300102e+05 -1.04295344e+06  1.93485000e+02]
  [-7.42300102e+05 -1.04295344e+06  1.93962000e+02]
  [-7.42300077e+05 -1.04295524e+06  1.93962000e+02]], distance to street 17.3 m
-2026-12-29 18:02:08,432 DEBUG find_relevant_facades: Wall [[-7.42300102e+05 -1.04295344e+06  1.93485000e+02]
+2026-12-30 17:15:16,426 DEBUG find_relevant_facades: Wall [[-7.42300102e+05 -1.04295344e+06  1.93485000e+02]
  [-7.42300004e+05 -1.04295100e+06  1.93485000e+02]
  [-7.42300004e+05 -1.04295100e+06  1.93973000e+02]
  [-7.42300102e+05 -1.04295344e+06  1.93973000e+02]], distance to street 17.4 m
-2026-12-29 18:02:08,434 DEBUG find_relevant_facades: Wall [[-7.42319629e+05 -1.04298441e+06  1.93485000e+02]
+2026-12-30 17:15:16,428 DEBUG find_relevant_facades: Wall [[-7.42319629e+05 -1.04298441e+06  1.93485000e+02]
  [-7.42319962e+05 -1.04297624e+06  1.93485000e+02]
  [-7.42319962e+05 -1.04297624e+06  1.93610000e+02]
  [-7.42319629e+05 -1.04298441e+06  1.93610000e+02]], distance to street 40.4 m
-2026-12-29 18:02:08,434 DEBUG find_relevant_facades: Wall [[-7.42319629e+05 -1.04298441e+06  2.20264000e+02]
+2026-12-30 17:15:16,428 DEBUG find_relevant_facades: Wall [[-7.42319629e+05 -1.04298441e+06  2.20264000e+02]
  [-7.42319676e+05 -1.04298326e+06  2.20264000e+02]
  [-7.42319676e+05 -1.04298326e+06  2.20754000e+02]
  [-7.42319629e+05 -1.04298441e+06  2.20754000e+02]], distance to street 40.2 m
-2026-12-29 18:02:08,436 DEBUG find_relevant_facades: Wall [[-7.42330581e+05 -1.04300056e+06  1.93485000e+02]
+2026-12-30 17:15:16,430 DEBUG find_relevant_facades: Wall [[-7.42330581e+05 -1.04300056e+06  1.93485000e+02]
  [-7.42330693e+05 -1.04299816e+06  1.93485000e+02]
  [-7.42330693e+05 -1.04299816e+06  1.93765000e+02]
  [-7.42330581e+05 -1.04300056e+06  1.93765000e+02]], distance to street 50.9 m
-2026-12-29 18:02:08,436 DEBUG find_relevant_facades: Wall [[-7.42322759e+05 -1.04300001e+06  1.93485000e+02]
+2026-12-30 17:15:16,430 DEBUG find_relevant_facades: Wall [[-7.42322759e+05 -1.04300001e+06  1.93485000e+02]
  [-7.42300020e+05 -1.04299841e+06  1.93485000e+02]
  [-7.42300020e+05 -1.04299841e+06  2.18560000e+02]
  [-7.42322759e+05 -1.04300001e+06  2.18560000e+02]], distance to street 101.3 m
-2026-12-29 18:02:08,437 DEBUG find_relevant_facades: Wall [[-7.42300020e+05 -1.04299841e+06  1.93485000e+02]
+2026-12-30 17:15:16,430 DEBUG find_relevant_facades: Wall [[-7.42300020e+05 -1.04299841e+06  1.93485000e+02]
  [-7.42299791e+05 -1.04299166e+06  1.93485000e+02]
  [-7.42299791e+05 -1.04299166e+06  2.18283000e+02]
  [-7.42300020e+05 -1.04299841e+06  2.18283000e+02]], distance to street 20.1 m
-2026-12-29 18:02:08,437 DEBUG find_relevant_facades: Wall [[-7.42301589e+05 -1.04299160e+06  1.93485000e+02]
+2026-12-30 17:15:16,431 DEBUG find_relevant_facades: Wall [[-7.42301589e+05 -1.04299160e+06  1.93485000e+02]
  [-7.42301616e+05 -1.04298701e+06  1.93485000e+02]
  [-7.42301616e+05 -1.04298701e+06  1.94398000e+02]
  [-7.42301589e+05 -1.04299160e+06  1.94398000e+02]], distance to street 21.9 m
-2026-12-29 18:02:08,437 DEBUG find_relevant_facades: Wall [[-7.42301612e+05 -1.04298766e+06  2.19854000e+02]
+2026-12-30 17:15:16,431 DEBUG find_relevant_facades: Wall [[-7.42301612e+05 -1.04298766e+06  2.19854000e+02]
  [-7.42301616e+05 -1.04298701e+06  2.19854000e+02]
  [-7.42301616e+05 -1.04298701e+06  2.19886000e+02]
  [-7.42301612e+05 -1.04298766e+06  2.19886000e+02]], distance to street 22.0 m
-2026-12-29 18:02:08,438 DEBUG find_relevant_facades: Wall [[-7.42301616e+05 -1.04298701e+06  1.93485000e+02]
+2026-12-30 17:15:16,432 DEBUG find_relevant_facades: Wall [[-7.42301616e+05 -1.04298701e+06  1.93485000e+02]
  [-7.42299636e+05 -1.04298709e+06  1.93485000e+02]
  [-7.42299636e+05 -1.04298709e+06  1.94398000e+02]
  [-7.42301616e+05 -1.04298701e+06  1.94398000e+02]], distance to street 115.1 m
-2026-12-29 18:02:08,438 DEBUG find_relevant_facades: Wall [[-7.42301616e+05 -1.04298701e+06  2.19858000e+02]
+2026-12-30 17:15:16,432 DEBUG find_relevant_facades: Wall [[-7.42301616e+05 -1.04298701e+06  2.19858000e+02]
  [-7.42301590e+05 -1.04298701e+06  2.19858000e+02]
  [-7.42301590e+05 -1.04298701e+06  2.19886000e+02]
  [-7.42301616e+05 -1.04298701e+06  2.19886000e+02]], distance to street 116.5 m
-2026-12-29 18:02:08,438 DEBUG find_relevant_facades: Wall [[-7.42299636e+05 -1.04298709e+06  1.93485000e+02]
+2026-12-30 17:15:16,432 DEBUG find_relevant_facades: Wall [[-7.42299636e+05 -1.04298709e+06  1.93485000e+02]
  [-7.42299514e+05 -1.04298349e+06  1.93485000e+02]
  [-7.42299514e+05 -1.04298349e+06  2.17796000e+02]
  [-7.42299636e+05 -1.04298709e+06  2.17796000e+02]], distance to street 20.0 m
-2026-12-29 18:02:08,439 DEBUG find_relevant_facades: Wall [[-7.42301694e+05 -1.04298336e+06  1.93485000e+02]
+2026-12-30 17:15:16,433 DEBUG find_relevant_facades: Wall [[-7.42301694e+05 -1.04298336e+06  1.93485000e+02]
  [-7.42301281e+05 -1.04297999e+06  1.93485000e+02]
  [-7.42301281e+05 -1.04297999e+06  1.94347000e+02]
  [-7.42301694e+05 -1.04298336e+06  1.94347000e+02]], distance to street 22.1 m
-2026-12-29 18:02:08,439 DEBUG find_relevant_facades: Wall [[-7.42301694e+05 -1.04298336e+06  2.19830000e+02]
+2026-12-30 17:15:16,433 DEBUG find_relevant_facades: Wall [[-7.42301694e+05 -1.04298336e+06  2.19830000e+02]
  [-7.42301281e+05 -1.04297999e+06  2.19830000e+02]
  [-7.42301281e+05 -1.04297999e+06  2.20125000e+02]
  [-7.42301694e+05 -1.04298336e+06  2.20125000e+02]], distance to street 22.1 m
-2026-12-29 18:02:08,440 DEBUG find_relevant_facades: Wall [[-7.42301281e+05 -1.04297999e+06  1.93485000e+02]
+2026-12-30 17:15:16,434 DEBUG find_relevant_facades: Wall [[-7.42301281e+05 -1.04297999e+06  1.93485000e+02]
  [-7.42299398e+05 -1.04298007e+06  1.93485000e+02]
  [-7.42299398e+05 -1.04298007e+06  1.94347000e+02]
  [-7.42301281e+05 -1.04297999e+06  1.94347000e+02]], distance to street 122.2 m
-2026-12-29 18:02:08,440 DEBUG find_relevant_facades: Wall [[-7.42299398e+05 -1.04298007e+06  1.93485000e+02]
+2026-12-30 17:15:16,434 DEBUG find_relevant_facades: Wall [[-7.42299398e+05 -1.04298007e+06  1.93485000e+02]
  [-7.42299046e+05 -1.04296971e+06  1.93485000e+02]
  [-7.42299046e+05 -1.04296971e+06  2.22138000e+02]
  [-7.42299398e+05 -1.04298007e+06  2.22138000e+02]], distance to street 19.9 m
-2026-12-29 18:02:08,441 DEBUG find_relevant_facades: Wall [[-7.42300602e+05 -1.04296971e+06  1.93485000e+02]
+2026-12-30 17:15:16,434 DEBUG find_relevant_facades: Wall [[-7.42300602e+05 -1.04296971e+06  1.93485000e+02]
  [-7.42300517e+05 -1.04296571e+06  1.93485000e+02]
  [-7.42300517e+05 -1.04296571e+06  1.94356000e+02]
  [-7.42300602e+05 -1.04296971e+06  1.94356000e+02]], distance to street 18.6 m
-2026-12-29 18:02:08,441 DEBUG find_relevant_facades: Wall [[-7.42300517e+05 -1.04296571e+06  1.93485000e+02]
+2026-12-30 17:15:16,435 DEBUG find_relevant_facades: Wall [[-7.42300517e+05 -1.04296571e+06  1.93485000e+02]
  [-7.42298912e+05 -1.04296575e+06  1.93485000e+02]
  [-7.42298912e+05 -1.04296575e+06  1.94356000e+02]
  [-7.42300517e+05 -1.04296571e+06  1.94356000e+02]], distance to street 132.5 m
-2026-12-29 18:02:08,441 DEBUG find_relevant_facades: Wall [[-7.42298912e+05 -1.04296575e+06  1.93485000e+02]
+2026-12-30 17:15:16,435 DEBUG find_relevant_facades: Wall [[-7.42298912e+05 -1.04296575e+06  1.93485000e+02]
  [-7.42298784e+05 -1.04296197e+06  1.93485000e+02]
  [-7.42298784e+05 -1.04296197e+06  2.18105000e+02]
  [-7.42298912e+05 -1.04296575e+06  2.18105000e+02]], distance to street 16.4 m
-2026-12-29 18:02:08,442 DEBUG find_relevant_facades: Wall [[-7.42315681e+05 -1.04298419e+06  2.20264000e+02]
+2026-12-30 17:15:16,436 DEBUG find_relevant_facades: Wall [[-7.42315681e+05 -1.04298419e+06  2.20264000e+02]
  [-7.42315831e+05 -1.04298208e+06  2.20264000e+02]
  [-7.42315831e+05 -1.04298208e+06  2.25642000e+02]
  [-7.42315681e+05 -1.04298419e+06  2.25642000e+02]], distance to street 36.4 m
-2026-12-29 18:02:08,443 DEBUG find_relevant_facades: Wall [[-7.42310072e+05 -1.04297024e+06  1.93468000e+02]
+2026-12-30 17:15:16,437 DEBUG find_relevant_facades: Wall [[-7.42310072e+05 -1.04297024e+06  1.93468000e+02]
  [-7.42308955e+05 -1.04295032e+06  1.93468000e+02]
  [-7.42308955e+05 -1.04295032e+06  1.93677000e+02]
  [-7.42310072e+05 -1.04297024e+06  1.93677000e+02]], distance to street 26.7 m
-2026-12-29 18:02:08,444 DEBUG find_relevant_facades: Wall [[-7.42310072e+05 -1.04297024e+06  2.20264000e+02]
+2026-12-30 17:15:16,438 DEBUG find_relevant_facades: Wall [[-7.42310072e+05 -1.04297024e+06  2.20264000e+02]
  [-7.42309249e+05 -1.04295471e+06  2.20264000e+02]
  [-7.42309249e+05 -1.04295471e+06  2.23164000e+02]
  [-7.42310072e+05 -1.04297024e+06  2.23164000e+02]], distance to street 27.1 m
-2026-12-29 18:02:08,445 DEBUG find_relevant_facades: Wall [[-7.42323219e+05 -1.04298255e+06  1.93286000e+02]
+2026-12-30 17:15:16,439 DEBUG find_relevant_facades: Wall [[-7.42323219e+05 -1.04298255e+06  1.93286000e+02]
  [-7.42323663e+05 -1.04297851e+06  1.93286000e+02]
  [-7.42323663e+05 -1.04297851e+06  1.93485000e+02]
  [-7.42323219e+05 -1.04298255e+06  1.93485000e+02]], distance to street 44.4 m
-2026-12-29 18:02:08,445 DEBUG find_relevant_facades: Wall [[-7.42323219e+05 -1.04298255e+06  2.18927000e+02]
+2026-12-30 17:15:16,439 DEBUG find_relevant_facades: Wall [[-7.42323219e+05 -1.04298255e+06  2.18927000e+02]
  [-7.42323450e+05 -1.04298045e+06  2.18927000e+02]
  [-7.42323450e+05 -1.04298045e+06  2.20635000e+02]
  [-7.42323219e+05 -1.04298255e+06  2.20635000e+02]], distance to street 44.2 m
-2026-12-29 18:02:08,446 DEBUG find_relevant_facades: Wall [[-7.42322814e+05 -1.04298625e+06  1.93384000e+02]
+2026-12-30 17:15:16,440 DEBUG find_relevant_facades: Wall [[-7.42322814e+05 -1.04298625e+06  1.93384000e+02]
  [-7.42323219e+05 -1.04298255e+06  1.93384000e+02]
  [-7.42323219e+05 -1.04298255e+06  1.93485000e+02]
  [-7.42322814e+05 -1.04298625e+06  1.93485000e+02]], distance to street 43.8 m
-2026-12-29 18:02:08,446 DEBUG find_relevant_facades: Wall [[-7.42323010e+05 -1.04298445e+06  2.19823000e+02]
+2026-12-30 17:15:16,440 DEBUG find_relevant_facades: Wall [[-7.42323010e+05 -1.04298445e+06  2.19823000e+02]
  [-7.42323219e+05 -1.04298255e+06  2.19823000e+02]
  [-7.42323219e+05 -1.04298255e+06  2.20635000e+02]
  [-7.42323010e+05 -1.04298445e+06  2.20635000e+02]], distance to street 44.0 m
-2026-12-29 18:02:08,447 DEBUG find_relevant_facades: Wall [[-7.42322759e+05 -1.04300001e+06  2.18507000e+02]
+2026-12-30 17:15:16,441 DEBUG find_relevant_facades: Wall [[-7.42322759e+05 -1.04300001e+06  2.18507000e+02]
  [-7.42322898e+05 -1.04299769e+06  2.18507000e+02]
  [-7.42322898e+05 -1.04299769e+06  2.19637000e+02]
  [-7.42322759e+05 -1.04300001e+06  2.19637000e+02]], distance to street 43.1 m
-2026-12-29 18:02:08,448 DEBUG find_relevant_facades: Wall [[-7.42300450e+05 -1.04296195e+06  2.18105000e+02]
+2026-12-30 17:15:16,442 DEBUG find_relevant_facades: Wall [[-7.42300450e+05 -1.04296195e+06  2.18105000e+02]
  [-7.42298784e+05 -1.04296197e+06  2.18105000e+02]
  [-7.42298784e+05 -1.04296197e+06  2.19836000e+02]
  [-7.42300450e+05 -1.04296195e+06  2.19836000e+02]], distance to street 131.1 m
-2026-12-29 18:02:08,448 DEBUG find_relevant_facades: Wall [[-7.42298784e+05 -1.04296197e+06  1.93973000e+02]
+2026-12-30 17:15:16,442 DEBUG find_relevant_facades: Wall [[-7.42298784e+05 -1.04296197e+06  1.93973000e+02]
  [-7.42298417e+05 -1.04295117e+06  1.93973000e+02]
  [-7.42298417e+05 -1.04295117e+06  2.19830000e+02]
  [-7.42298784e+05 -1.04296197e+06  2.19830000e+02]], distance to street 15.8 m
-2026-12-29 18:02:08,448 DEBUG find_relevant_facades: Wall [[-7.42298417e+05 -1.04295117e+06  1.93973000e+02]
+2026-12-30 17:15:16,442 DEBUG find_relevant_facades: Wall [[-7.42298417e+05 -1.04295117e+06  1.93973000e+02]
  [-7.42300004e+05 -1.04295100e+06  1.93973000e+02]
  [-7.42300004e+05 -1.04295100e+06  2.19830000e+02]
  [-7.42298417e+05 -1.04295117e+06  2.19830000e+02]], distance to street 75.0 m
-2026-12-29 18:02:08,449 DEBUG find_relevant_facades: Wall [[-7.42299791e+05 -1.04299166e+06  1.94398000e+02]
+2026-12-30 17:15:16,443 DEBUG find_relevant_facades: Wall [[-7.42299791e+05 -1.04299166e+06  1.94398000e+02]
  [-7.42299636e+05 -1.04298709e+06  1.94398000e+02]
  [-7.42299636e+05 -1.04298709e+06  2.19830000e+02]
  [-7.42299791e+05 -1.04299166e+06  2.19830000e+02]], distance to street 20.0 m
-2026-12-29 18:02:08,449 DEBUG find_relevant_facades: Wall [[-7.42301459e+05 -1.04299160e+06  2.18028000e+02]
+2026-12-30 17:15:16,443 DEBUG find_relevant_facades: Wall [[-7.42301459e+05 -1.04299160e+06  2.18028000e+02]
  [-7.42299791e+05 -1.04299166e+06  2.18028000e+02]
  [-7.42299791e+05 -1.04299166e+06  2.19830000e+02]
  [-7.42301459e+05 -1.04299160e+06  2.19830000e+02]], distance to street 108.6 m
-2026-12-29 18:02:08,450 DEBUG find_relevant_facades: Wall [[-7.42299514e+05 -1.04298349e+06  1.94347000e+02]
+2026-12-30 17:15:16,444 DEBUG find_relevant_facades: Wall [[-7.42299514e+05 -1.04298349e+06  1.94347000e+02]
  [-7.42299398e+05 -1.04298007e+06  1.94347000e+02]
  [-7.42299398e+05 -1.04298007e+06  2.19830000e+02]
  [-7.42299514e+05 -1.04298349e+06  2.19830000e+02]], distance to street 20.0 m
-2026-12-29 18:02:08,450 DEBUG find_relevant_facades: Wall [[-7.42299046e+05 -1.04296971e+06  1.94356000e+02]
+2026-12-30 17:15:16,444 DEBUG find_relevant_facades: Wall [[-7.42299046e+05 -1.04296971e+06  1.94356000e+02]
  [-7.42298912e+05 -1.04296575e+06  1.94356000e+02]
  [-7.42298912e+05 -1.04296575e+06  2.19830000e+02]
  [-7.42299046e+05 -1.04296971e+06  2.19830000e+02]], distance to street 17.1 m
-2026-12-29 18:02:08,451 DEBUG find_relevant_facades: Wall [[-7.42303041e+05 -1.04299574e+06  2.20547000e+02]
+2026-12-30 17:15:16,445 DEBUG find_relevant_facades: Wall [[-7.42303041e+05 -1.04299574e+06  2.20547000e+02]
  [-7.42302118e+05 -1.04299554e+06  2.20547000e+02]
  [-7.42302118e+05 -1.04299554e+06  2.26409000e+02]
  [-7.42303041e+05 -1.04299574e+06  2.26409000e+02]], distance to street 53.3 m
-2026-12-29 18:02:08,452 DEBUG find_relevant_facades: Wall [[-7.42302118e+05 -1.04299554e+06  2.20154000e+02]
+2026-12-30 17:15:16,445 DEBUG find_relevant_facades: Wall [[-7.42302118e+05 -1.04299554e+06  2.20154000e+02]
  [-7.42301755e+05 -1.04299523e+06  2.20154000e+02]
  [-7.42301755e+05 -1.04299523e+06  2.26409000e+02]
  [-7.42302118e+05 -1.04299554e+06  2.26409000e+02]], distance to street 27.9 m
-2026-12-29 18:02:08,452 DEBUG find_relevant_facades: Wall [[-7.42301755e+05 -1.04299523e+06  2.19799000e+02]
+2026-12-30 17:15:16,446 DEBUG find_relevant_facades: Wall [[-7.42301755e+05 -1.04299523e+06  2.19799000e+02]
  [-7.42301427e+05 -1.04299434e+06  2.19799000e+02]
  [-7.42301427e+05 -1.04299434e+06  2.26409000e+02]
  [-7.42301755e+05 -1.04299523e+06  2.26409000e+02]], distance to street 23.0 m
-2026-12-29 18:02:08,452 DEBUG find_relevant_facades: Wall [[-7.42301427e+05 -1.04299434e+06  2.19799000e+02]
+2026-12-30 17:15:16,446 DEBUG find_relevant_facades: Wall [[-7.42301427e+05 -1.04299434e+06  2.19799000e+02]
  [-7.42301493e+05 -1.04299386e+06  2.19799000e+02]
  [-7.42301493e+05 -1.04299386e+06  2.26409000e+02]
  [-7.42301427e+05 -1.04299434e+06  2.26409000e+02]], distance to street 22.0 m
-2026-12-29 18:02:08,453 DEBUG find_relevant_facades: Wall [[-7.42301493e+05 -1.04299386e+06  2.19870000e+02]
+2026-12-30 17:15:16,447 DEBUG find_relevant_facades: Wall [[-7.42301493e+05 -1.04299386e+06  2.19870000e+02]
  [-7.42302051e+05 -1.04299310e+06  2.19870000e+02]
  [-7.42302051e+05 -1.04299310e+06  2.26409000e+02]
  [-7.42301493e+05 -1.04299386e+06  2.26409000e+02]], distance to street 27.7 m
-2026-12-29 18:02:08,453 DEBUG find_relevant_facades: Wall [[-7.42302051e+05 -1.04299310e+06  2.20472000e+02]
+2026-12-30 17:15:16,447 DEBUG find_relevant_facades: Wall [[-7.42302051e+05 -1.04299310e+06  2.20472000e+02]
  [-7.42302485e+05 -1.04299290e+06  2.20472000e+02]
  [-7.42302485e+05 -1.04299290e+06  2.26409000e+02]
  [-7.42302051e+05 -1.04299310e+06  2.26409000e+02]], distance to street 46.2 m
-2026-12-29 18:02:08,454 DEBUG find_relevant_facades: Wall [[-7.42301050e+05 -1.04295552e+06  2.19729000e+02]
+2026-12-30 17:15:16,448 DEBUG find_relevant_facades: Wall [[-7.42301050e+05 -1.04295552e+06  2.19729000e+02]
  [-7.42300077e+05 -1.04295524e+06  2.19729000e+02]
  [-7.42300077e+05 -1.04295524e+06  2.26317000e+02]
  [-7.42301050e+05 -1.04295552e+06  2.26317000e+02]], distance to street 62.2 m
-2026-12-29 18:02:08,454 DEBUG find_relevant_facades: Wall [[-7.42300077e+05 -1.04295524e+06  1.93962000e+02]
+2026-12-30 17:15:16,448 DEBUG find_relevant_facades: Wall [[-7.42300077e+05 -1.04295524e+06  1.93962000e+02]
  [-7.42299728e+05 -1.04295442e+06  1.93962000e+02]
  [-7.42299728e+05 -1.04295442e+06  1.93973000e+02]
  [-7.42300077e+05 -1.04295524e+06  1.93973000e+02]], distance to street 18.6 m
-2026-12-29 18:02:08,455 DEBUG find_relevant_facades: Wall [[-7.42300077e+05 -1.04295524e+06  2.19830000e+02]
+2026-12-30 17:15:16,448 DEBUG find_relevant_facades: Wall [[-7.42300077e+05 -1.04295524e+06  2.19830000e+02]
  [-7.42299728e+05 -1.04295442e+06  2.19830000e+02]
  [-7.42299728e+05 -1.04295442e+06  2.26317000e+02]
  [-7.42300077e+05 -1.04295524e+06  2.26317000e+02]], distance to street 18.6 m
-2026-12-29 18:02:08,455 DEBUG find_relevant_facades: Wall [[-7.42299728e+05 -1.04295442e+06  1.93962000e+02]
+2026-12-30 17:15:16,449 DEBUG find_relevant_facades: Wall [[-7.42299728e+05 -1.04295442e+06  1.93962000e+02]
  [-7.42299949e+05 -1.04295353e+06  1.93962000e+02]
  [-7.42299949e+05 -1.04295353e+06  1.93973000e+02]
  [-7.42299728e+05 -1.04295442e+06  1.93973000e+02]], distance to street 17.7 m
-2026-12-29 18:02:08,455 DEBUG find_relevant_facades: Wall [[-7.42299728e+05 -1.04295442e+06  2.19830000e+02]
+2026-12-30 17:15:16,449 DEBUG find_relevant_facades: Wall [[-7.42299728e+05 -1.04295442e+06  2.19830000e+02]
  [-7.42299949e+05 -1.04295353e+06  2.19830000e+02]
  [-7.42299949e+05 -1.04295353e+06  2.26317000e+02]
  [-7.42299728e+05 -1.04295442e+06  2.26317000e+02]], distance to street 17.7 m
-2026-12-29 18:02:08,456 DEBUG find_relevant_facades: Wall [[-7.42299949e+05 -1.04295353e+06  1.93962000e+02]
+2026-12-30 17:15:16,449 DEBUG find_relevant_facades: Wall [[-7.42299949e+05 -1.04295353e+06  1.93962000e+02]
  [-7.42300102e+05 -1.04295344e+06  1.93962000e+02]
  [-7.42300102e+05 -1.04295344e+06  1.93973000e+02]
  [-7.42299949e+05 -1.04295353e+06  1.93973000e+02]], distance to street 35.3 m
-2026-12-29 18:02:08,456 DEBUG find_relevant_facades: Wall [[-7.42299949e+05 -1.04295353e+06  2.19830000e+02]
+2026-12-30 17:15:16,450 DEBUG find_relevant_facades: Wall [[-7.42299949e+05 -1.04295353e+06  2.19830000e+02]
  [-7.42300906e+05 -1.04295300e+06  2.19830000e+02]
  [-7.42300906e+05 -1.04295300e+06  2.26317000e+02]
  [-7.42299949e+05 -1.04295353e+06  2.26317000e+02]], distance to street 36.1 m
-2026-12-29 18:02:08,457 DEBUG find_relevant_facades: Detected relevant facades: [1, 6, 9, 14, 23, 25, 26, 27, 28, 39, 40, 48, 52, 55, 56, 59, 62, 63, 65, 67, 69, 74, 80, 86, 90, 91, 93, 94, 99, 105, 107, 112, 114, 123]
-2026-12-29 18:02:08,457 INFO find_relevant_facades: Discarded small facade, area 3.1 m2
-2026-12-29 18:02:08,457 INFO find_relevant_facades: Discarded small facade, area 2.6 m2
-2026-12-29 18:02:08,457 INFO find_relevant_facades: Discarded small facade, area 17.7 m2
-2026-12-29 18:02:08,458 INFO find_relevant_facades: Discarded small facade, area 18.0 m2
-2026-12-29 18:02:08,458 INFO find_relevant_facades: Discarded small facade, area 0.8 m2
-2026-12-29 18:02:08,458 INFO find_relevant_facades: Discarded small facade, area 3.3 m2
-2026-12-29 18:02:08,458 INFO find_relevant_facades: Discarded small facade, area 0.0 m2
-2026-12-29 18:02:08,458 INFO find_relevant_facades: Discarded small facade, area 0.9 m2
-2026-12-29 18:02:08,459 INFO find_relevant_facades: Discarded small facade, area 1.2 m2
-2026-12-29 18:02:08,459 INFO find_relevant_facades: Discarded small facade, area 1.0 m2
-2026-12-29 18:02:08,459 INFO find_relevant_facades: Discarded small facade, area 0.6 m2
-2026-12-29 18:02:08,459 INFO find_relevant_facades: Discarded small facade, area 0.7 m2
-2026-12-29 18:02:08,460 INFO find_relevant_facades: Discarded small facade, area 4.2 m2
-2026-12-29 18:02:08,460 INFO find_relevant_facades: Discarded small facade, area 0.0 m2
-2026-12-29 18:02:08,460 INFO find_relevant_facades: Discarded small facade, area 2.9 m2
-2026-12-29 18:02:08,460 INFO find_relevant_facades: Discarded small facade, area 1.0 m2
-2026-12-29 18:02:08,461 INFO find_relevant_facades: Discarded small facade, area 3.5 m2
-2026-12-29 18:02:08,461 INFO find_relevant_facades: Discarded small facade, area 11.4 m2
-2026-12-29 18:02:08,461 INFO find_relevant_facades: Discarded small facade, area 4.2 m2
-2026-12-29 18:02:08,461 INFO find_relevant_facades: Discarded small facade, area 45.1 m2
-2026-12-29 18:02:08,461 INFO find_relevant_facades: Discarded small facade, area 0.8 m2
-2026-12-29 18:02:08,462 INFO find_relevant_facades: Discarded small facade, area 3.6 m2
-2026-12-29 18:02:08,462 INFO find_relevant_facades: Discarded small facade, area 0.4 m2
-2026-12-29 18:02:08,462 INFO find_relevant_facades: Discarded small facade, area 1.6 m2
-2026-12-29 18:02:08,462 INFO find_relevant_facades: Discarded small facade, area 2.6 m2
-2026-12-29 18:02:08,463 INFO find_relevant_facades: Discarded small facade, area 3.2 m2
-2026-12-29 18:02:08,945 DEBUG __main__: Facade
-2026-12-29 18:02:09,657 DEBUG __main__: Facade
-2026-12-29 18:02:10,403 DEBUG __main__: Facade
-2026-12-29 18:02:11,178 DEBUG __main__: Facade
-2026-12-29 18:02:11,946 DEBUG __main__: Facade
-2026-12-29 18:02:12,686 DEBUG __main__: Facade
-2026-12-29 18:02:13,513 DEBUG __main__: Facade
-2026-12-29 18:02:14,329 DEBUG __main__: Facade
-2026-12-29 18:02:15,074 DEBUG find_details_image: Detected 8 floor edges
-2026-12-29 18:02:15,074 INFO __main__: _79420: floors: 8
-2026-12-29 18:02:17,044 DEBUG find_relevant_facades: Detected relevant roofs: 8
-2026-12-29 18:02:17,044 INFO find_relevant_facades: Discarded small facade, area 8.5 m2
-2026-12-29 18:02:17,045 INFO find_relevant_facades: Discarded small facade, area 20.6 m2
-2026-12-29 18:02:17,045 INFO find_relevant_facades: Discarded small facade, area 0.3 m2
-2026-12-29 18:02:17,045 INFO find_relevant_facades: Discarded small facade, area 0.4 m2
-2026-12-29 18:02:17,046 INFO find_relevant_facades: Discarded small facade, area 5.8 m2
-2026-12-29 18:02:17,046 INFO find_relevant_facades: Discarded small facade, area 4.4 m2
-2026-12-29 18:02:17,047 INFO find_relevant_facades: Discarded small facade, area 32.1 m2
-2026-12-29 18:02:17,592 DEBUG __main__: Roof
-2026-12-29 18:02:18,341 DEBUG find_details_image: Detected 2 floor edges
-2026-12-29 18:02:18,341 INFO __main__: _79420: roof floors: 2
+2026-12-30 17:15:16,453 DEBUG find_relevant_facades: Detected relevant facades: [1, 6, 9, 14, 23, 25, 26, 27, 28, 39, 40, 48, 52, 55, 56, 59, 62, 63, 65, 67, 69, 74, 80, 86, 90, 91, 93, 94, 99, 105, 107, 112, 114, 123]
+2026-12-30 17:15:16,453 INFO find_relevant_facades: Discarded small facade, area 3.1 m2
+2026-12-30 17:15:16,454 INFO find_relevant_facades: Discarded small facade, area 2.6 m2
+2026-12-30 17:15:16,454 INFO find_relevant_facades: Discarded small facade, area 17.7 m2
+2026-12-30 17:15:16,454 INFO find_relevant_facades: Discarded small facade, area 18.0 m2
+2026-12-30 17:15:16,454 INFO find_relevant_facades: Discarded small facade, area 0.8 m2
+2026-12-30 17:15:16,454 INFO find_relevant_facades: Discarded small facade, area 3.3 m2
+2026-12-30 17:15:16,455 INFO find_relevant_facades: Discarded small facade, area 0.0 m2
+2026-12-30 17:15:16,455 INFO find_relevant_facades: Discarded small facade, area 0.9 m2
+2026-12-30 17:15:16,455 INFO find_relevant_facades: Discarded small facade, area 1.2 m2
+2026-12-30 17:15:16,455 INFO find_relevant_facades: Discarded small facade, area 1.0 m2
+2026-12-30 17:15:16,456 INFO find_relevant_facades: Discarded small facade, area 0.6 m2
+2026-12-30 17:15:16,456 INFO find_relevant_facades: Discarded small facade, area 0.7 m2
+2026-12-30 17:15:16,456 INFO find_relevant_facades: Discarded small facade, area 4.2 m2
+2026-12-30 17:15:16,456 INFO find_relevant_facades: Discarded small facade, area 0.0 m2
+2026-12-30 17:15:16,457 INFO find_relevant_facades: Discarded small facade, area 2.9 m2
+2026-12-30 17:15:16,457 INFO find_relevant_facades: Discarded small facade, area 1.0 m2
+2026-12-30 17:15:16,457 INFO find_relevant_facades: Discarded small facade, area 3.5 m2
+2026-12-30 17:15:16,458 INFO find_relevant_facades: Discarded small facade, area 11.4 m2
+2026-12-30 17:15:16,458 INFO find_relevant_facades: Discarded small facade, area 4.2 m2
+2026-12-30 17:15:16,458 INFO find_relevant_facades: Discarded small facade, area 45.1 m2
+2026-12-30 17:15:16,458 INFO find_relevant_facades: Discarded small facade, area 0.8 m2
+2026-12-30 17:15:16,459 INFO find_relevant_facades: Discarded small facade, area 3.6 m2
+2026-12-30 17:15:16,459 INFO find_relevant_facades: Discarded small facade, area 0.4 m2
+2026-12-30 17:15:16,459 INFO find_relevant_facades: Discarded small facade, area 1.6 m2
+2026-12-30 17:15:16,459 INFO find_relevant_facades: Discarded small facade, area 2.6 m2
+2026-12-30 17:15:16,460 INFO find_relevant_facades: Discarded small facade, area 3.2 m2
+2026-12-30 17:15:16,460 DEBUG __main__: Facade
+2026-12-30 17:15:17,187 DEBUG __main__: Facade
+2026-12-30 17:15:17,190 DEBUG __main__: Facade
+2026-12-30 17:15:17,193 DEBUG __main__: Facade
+2026-12-30 17:15:17,196 DEBUG __main__: Facade
+2026-12-30 17:15:17,199 DEBUG __main__: Facade
+2026-12-30 17:15:17,202 DEBUG __main__: Facade
+2026-12-30 17:15:17,204 DEBUG __main__: Facade
+2026-12-30 17:15:17,226 DEBUG find_details_image: Detected 8 floor edges
+2026-12-30 17:15:17,226 INFO __main__: _79420: floors: 8
+2026-12-30 17:15:17,763 DEBUG find_relevant_facades: Detected relevant roofs: 8
+2026-12-30 17:15:17,763 INFO find_relevant_facades: Discarded small facade, area 8.5 m2
+2026-12-30 17:15:17,763 INFO find_relevant_facades: Discarded small facade, area 20.6 m2
+2026-12-30 17:15:17,764 INFO find_relevant_facades: Discarded small facade, area 0.3 m2
+2026-12-30 17:15:17,764 INFO find_relevant_facades: Discarded small facade, area 0.4 m2
+2026-12-30 17:15:17,764 INFO find_relevant_facades: Discarded small facade, area 5.8 m2
+2026-12-30 17:15:17,764 INFO find_relevant_facades: Discarded small facade, area 4.4 m2
+2026-12-30 17:15:17,764 INFO find_relevant_facades: Discarded small facade, area 32.1 m2
+2026-12-30 17:15:17,765 DEBUG __main__: Roof
+2026-12-30 17:15:17,773 DEBUG find_details_image: Detected 2 floor edges
+2026-12-30 17:15:17,773 INFO __main__: _79420: roof floors: 2

@@ -1,7 +1,8 @@
 import os
 import cv2
 import numpy as np
-import shapefile                    
+import shapefile    
+from functools import lru_cache                
 
 from find_relevant_facades import find_relevant_facades
 from scew import scew
@@ -24,6 +25,15 @@ def load_footprints(group_dir):
         corners = np.array(shp.points[:4])    
         result[name] = corners
     return result
+
+
+@lru_cache(maxsize=None)
+def load_cameras(group_dir):
+    cameras = {}
+    for name, corners in load_footprints(group_dir).items():
+        if "Nadir" not in name:
+            cameras[name] = camera_from_footprint(corners)
+    return cameras
 
 
 #Rebuild a pinhole camera from the 4 ground corners of one image.
@@ -57,20 +67,18 @@ def camera_from_footprint(corners, ground_z=FOOTPRINT_Z, w=IMAGE_WIDTH_PX, h=IMA
 
 
 def project(cam, points):
-    X = np.atleast_2d(points) - cam["origin"]
+    X = points - cam["origin"]
     x = cam["P"] @ np.column_stack([X, np.ones(len(X))]).T
     return (x[:2] / x[2]).T
 
 
 # Oblique image that looks most straight at the facade.
-def best_image(facade, normal, footprints):
+def best_image(facade, normal, cameras):
     center = np.mean(facade, axis=0)
     best = None
-    for name, corners in footprints.items():
-        if "Nadir" in name:                    
-            continue
-        cam = camera_from_footprint(corners)
+    for name, cam in cameras.items():
         uv = project(cam, facade)
+
         if uv.min() < 0 or uv[:, 0].max() > IMAGE_WIDTH_PX or uv[:, 1].max() > IMAGE_HEIGHT_PX:
             continue                          
 
@@ -83,7 +91,7 @@ def best_image(facade, normal, footprints):
 
 
 def facade_image_coords(facade, normal, group_dir):
-    found = best_image(facade, normal, load_footprints(group_dir))
+    found = best_image(facade, normal, load_cameras(group_dir))
     if found is None:
         return None
     name, cam = found
@@ -91,20 +99,9 @@ def facade_image_coords(facade, normal, group_dir):
 
 
 def scew_input(uv, facade):
-    pts = np.asarray(facade, dtype=float)
-
-    c = pts - pts.mean(axis=0)
-    n = sum(np.cross(c[i], c[(i + 1) % len(c)]) for i in range(len(c)))[:2]
-    right = np.array([-n[1], n[0]])          
-    along = pts[:, :2] @ right
-
-    by_z = np.argsort(pts[:, 2])
-    bottom = by_z[:2][np.argsort(along[by_z[:2]])]    
-    top = by_z[2:][np.argsort(along[by_z[2:]])]
-
-    W = np.linalg.norm(pts[bottom[1], :2] - pts[bottom[0], :2])    
-    H = pts[top, 2].mean() - pts[bottom, 2].mean()
-    return uv[[top[0], top[1], bottom[1], bottom[0]]], W, H
+    W = np.linalg.norm(facade[1, :2] - facade[0, :2])
+    H = facade[2, 2] - facade[1, 2]
+    return uv[::-1], W, H
 
 
 

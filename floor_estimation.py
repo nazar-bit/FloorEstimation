@@ -2,6 +2,7 @@ import logging
 import numpy as np
 import cv2
 import os
+from functools import lru_cache 
 
 from find_relevant_facades import find_relevant_facades
 from find_relevant_facades import find_relevant_roofs
@@ -30,6 +31,13 @@ DETAILS_ROOF_IMG_NAME = "details_roofs"
 logger = logging.getLogger(__name__)
 
 
+
+
+@lru_cache(maxsize=2)
+def load_photo(path):
+    return cv2.imread(path)
+
+
 def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=False):
     facades = find_relevant_facades(street_name, model_file, target_id)
     if not facades:
@@ -48,19 +56,28 @@ def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=Fa
 
     idx = 0
     skewed_facade_imgs = []
+    visible_facades = []
     for facade in facades:
         logger.debug("Facade")
-        name, uv = facade_image_coords(facade[0], facade[1], group_dir)
+        found = facade_image_coords(facade[0], facade[1], group_dir)
+        if found is None:
+            logger.error("%s: no photo sees one of the facades, skipping it", target_id)
+            continue
+        name, uv = found
         uv, W, H = scew_input(uv.round(), facade[0])
 
-        relevant_img = cv2.imread(os.path.join(group_dir, name + ".jpg"))
+        relevant_img = load_photo(os.path.join(group_dir, name + ".jpg"))
         skewed_name = None
         if debug_imgs is not False:
             idx += 1
             skewed_name = DEBUG_IMGS_FOLDER_NAME + SKEWED_FACADE_IMG_NAME + str(idx) + ".jpg"
+        visible_facades.append(facade) 
         skewed_facade_imgs.append(scew(relevant_img, W, H, uv, gen_img_name=skewed_name))
 
-    united_img = unite_facades(skewed_facade_imgs, facades, gen_img_name=united_facade_name)
+    if not visible_facades:                 
+        logger.error("%s: no photo sees any of the facades", target_id)
+        return
+    united_img = unite_facades(skewed_facade_imgs, visible_facades, gen_img_name=united_facade_name)
     floors = find_floors(united_img, s, gen_img_name=details_facade_name)
     logger.info("%s: floors: %d", target_id, floors)
 
@@ -76,7 +93,7 @@ def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=Fa
         name, uv = facade_image_coords(roof[0], roof[1], group_dir)
         uv, W, H = scew_input(uv.round(), roof[0])
 
-        relevant_img = cv2.imread(os.path.join(group_dir, name + ".jpg"))
+        relevant_img = load_photo(os.path.join(group_dir, name + ".jpg"))
         skewed_name = None
         if debug_imgs is not False:
             idx += 1
