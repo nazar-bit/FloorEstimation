@@ -23,7 +23,9 @@ def find_edges_Prewitt(enhanced):
 
 def find_edges_Canny(enhanced):
     blurred = cv2.GaussianBlur(enhanced, (5, 5), 1.4)
-    return cv2.Canny(blurred, threshold1=50, threshold2=150)
+    dx = cv2.Sobel(blurred, cv2.CV_16S, 1, 0, ksize=3)
+    dy = np.zeros_like(dx)
+    return cv2.Canny(dx, dy, 50, 150)
 
 
 

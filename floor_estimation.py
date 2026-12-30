@@ -41,7 +41,7 @@ def load_photo(path):
 def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=False):
     facades = find_relevant_facades(street_name, model_file, target_id)
     if not facades:
-        return
+        return None, None
 
     united_facade_name = None
     details_facade_name = None
@@ -76,7 +76,7 @@ def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=Fa
 
     if not visible_facades:                 
         logger.error("%s: no photo sees any of the facades", target_id)
-        return
+        return None, None
     united_img = unite_facades(skewed_facade_imgs, visible_facades, gen_img_name=united_facade_name)
     floors = find_floors(united_img, s, gen_img_name=details_facade_name)
     logger.info("%s: floors: %d", target_id, floors)
@@ -84,13 +84,17 @@ def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=Fa
     roofs = find_relevant_roofs(model_file, target_id, facades[0][1])
     if not roofs:
         logger.info("%s: roof floors: 0 (no sloped roofs facing the street)", target_id)
-        return
+        return floors, 0
     
     idx = 0
     skewed_roof_imgs = []
     for roof in roofs:
         logger.debug("Roof")
-        name, uv = facade_image_coords(roof[0], roof[1], group_dir)
+        found = facade_image_coords(roof[0], roof[1], group_dir)
+        if found is None:
+            logger.error("%s: no photo sees one of the roofs", target_id)
+            return floors, None
+        name, uv = found
         uv, W, H = scew_input(uv.round(), roof[0])
 
         relevant_img = load_photo(os.path.join(group_dir, name + ".jpg"))
@@ -103,6 +107,7 @@ def estimate_floors(street_name, model_file, target_id, group_dir, debug_imgs=Fa
     united_roofs_img = unite_facades(skewed_roof_imgs, roofs, gen_img_name=united_roof_name)
     roof_floors = find_floors(united_roofs_img, s, gen_img_name=details_roof_name)
     logger.info("%s: roof floors: %d", target_id, roof_floors)
+    return floors, roof_floors
 
     
    
